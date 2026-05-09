@@ -137,6 +137,9 @@ curl -X GET "http://localhost:8000/currency/currencies" \
 При необходимости можно переключиться на другой провайдер,
 изменив `EXCHANGE_API_URL` и `EXCHANGE_API_KEY` в файле `.env`.
 
+
+https://github.com/alexbykovchenko/currency-exchange
+
 ## Тестирование
 
 ```bash
